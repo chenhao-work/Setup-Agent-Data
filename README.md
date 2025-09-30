@@ -29,3 +29,23 @@ This repository contains the raw data and data processing scripts used in the re
 2. **Generate Table 2**: Run `logs/analyze_tokens.py` to produce the data for Table 2. Ensure the required input files are in the `logs/` directory.
 
 This repository serves as a companion to the paper and provides all necessary data and tools for reproducing the results.
+
+## Appendix: Evaluation Projects Overview
+
+| **Project**             | **Test Cases** | **LOC** | **Category**                  | **Build Tool** | **Test Framework** |
+|-------------------------|----------------|---------|------------------------------|----------------|--------------------|
+| commons-lang           | 4349           | 117K    | Core & Text Processing       | Maven          | JUnit              |
+| commons-text           | 1219           | 31K     | Core & Text Processing       | Maven          | JUnit              |
+| commons-csv            | 518            | 32K     | Core & Text Processing       | Maven          | JUnit              |
+| commons-configuration  | 2664           | 76K     | Config & Validation          | Maven          | JUnit              |
+| commons-validator      | 402            | 22K     | Config & Validation          | Maven          | JUnit              |
+| commons-beanutils      | 965            | 28K     | Language & Bean Utilities    | Maven          | JUnit              |
+| commons-jexl           | 978            | 46K     | Language & Bean Utilities    | Maven          | JUnit              |
+| commons-compress       | 1898           | 86K     | I/O & Database               | Maven          | JUnit              |
+| commons-cli            | 451            | 15K     | I/O & Database               | Maven          | JUnit              |
+| commons-dbcp           | 1163           | 37K     | I/O & Database               | Maven          | JUnit              |
+| shiro                  | 497            | 61K     | Security Framework           | Maven          | JUnit/TestNG       |
+| hudi                   | 4583           | 524K    | Data Lake / Storage          | Maven          | JUnit              |
+| samza                  | 2248           | 185K    | Stream Processing            | Gradle         | JUnit              |
+| storm                  | 1261           | 390K    | Stream Processing            | Maven          | JUnit              |
+| tika                   | 2279           | 245K    | Content Analysis             | Maven          | JUnit              |
