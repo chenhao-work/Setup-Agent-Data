@@ -2,8 +2,8 @@ import os
 import csv
 import re
 
-summary_dir = "/Users/zhaogengwu/Documents/GitHub/Setup-Agent/logs/Log_Results/summary"
-output_file = os.path.join(summary_dir, "summary_combined.csv")
+summary_dir = "logs/summary/"
+output_file = os.path.join("logs", "summary_combined.csv")
 
 def extract_model_run(filename):
     # filename: {model_combo}_{run_id}.csv

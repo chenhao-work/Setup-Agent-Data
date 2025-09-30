@@ -252,6 +252,8 @@ def batch_parse_project_folders(parent_folder: str):
     return results
 
 def save_results_to_csv(parent_folder,output_path=None):
+    # 如果一个参数，则为项目log的目录。会在该目录下生成 project_results.csv
+    # 如果两个参数，则第二个为输出csv路径
     results = batch_parse_project_folders(parent_folder)
     df = pd.DataFrame(results)
     if output_path is None:
@@ -260,6 +262,8 @@ def save_results_to_csv(parent_folder,output_path=None):
     print(f"Saved to {output_path}")
 
 if __name__ == "__main__":
-    # 如果一个参数，则为项目log的目录。会在该目录下生成 project_results.csv
-    # 如果两个参数，则第二个为输出csv路径
-    save_results_to_csv("logs/Log_Results/new gpt5+5")
+    parent_folder = "logs/Log_Results"
+    for entry in Path(parent_folder).iterdir():
+        if entry.is_dir():
+            output_path = "logs/summary/" + f"{entry.name}.csv"
+            save_results_to_csv(str(entry),output_path)
