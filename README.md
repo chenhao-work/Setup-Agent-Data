@@ -49,3 +49,9 @@ This repository serves as a companion to the paper and provides all necessary da
 | samza                  | 2248           | 185K    | Stream Processing            | Gradle         | JUnit              |
 | storm                  | 1261           | 390K    | Stream Processing            | Maven          | JUnit              |
 | tika                   | 2279           | 245K    | Content Analysis             | Maven          | JUnit              |
+
+## Appendix: Configuration Success Overview
+
+Each project was configured three times using various combinations. The results show that every project was successfully configured at least once. Below is a heatmap summarizing the success rates:
+
+![Configuration Success Heatmap](Heatmap.png)
